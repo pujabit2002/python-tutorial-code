@@ -20,3 +20,18 @@ del student2
 student3={"name":"mithu", "age":3, "city":"Patna"}
 del student3["age"]
 print(student3)
+
+
+"""
+The 35 hard keywords are further grouped into functional categories:
+
+Value Keywords: True, False, None
+Operator Keywords: and, or, not, in, is
+Control Flow Keywords: if, elif, else, for, while, break, continue, pass
+Structure Keywords: def, class, with, as, lambda
+Returning Keywords: return, yield
+Import Keywords: import, from
+Exception Handling Keywords: try, except, raise, finally, assert
+Variable Handling Keywords: del, global, nonlocal
+Asynchronous Programming Keywords: async, await ⁠
+"""

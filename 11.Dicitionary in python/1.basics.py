@@ -1,4 +1,4 @@
-#note:- keys hai jo immutable honoa chahiye
+#note:- keys hai jo immutable hona chahiye
 
 marks={}
 print(marks)
