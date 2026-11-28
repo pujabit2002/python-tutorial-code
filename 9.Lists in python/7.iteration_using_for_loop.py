@@ -14,6 +14,13 @@ for i in range(0,n):
 print(total)
 print()
 
+
+#
+lst=[2,4,6,8,1,3,5]
+n=len(lst)
+for i in range(n-1,-1,-1):
+    print(lst[i],end=" ")
+
 #
 nums=[2, 4, 23, 26, 49, 59, 20, 46, 59, 89]
 for i in nums:
