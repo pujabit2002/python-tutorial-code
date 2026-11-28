@@ -3,6 +3,7 @@ name="Anirudh"
 def greet():
     print(f"Hey {name}! Good morning")
 greet()
+print(name)
 
 #2nd 
 name="Anirudh"

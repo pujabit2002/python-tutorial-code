@@ -15,5 +15,4 @@ for detail in mapping.items():
 #2nd method
 mapping={"china":"shanghai", "india":"Delhi", "japan":"Tokyo", "united states":"New york city", "Brazil":"Sao Paulo"}
 for countries,cities in mapping.items():
-   
     print(f"countries: {countries} -> cities: cities")
