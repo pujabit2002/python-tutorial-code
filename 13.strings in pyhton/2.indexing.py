@@ -29,3 +29,9 @@ This allows for convenient access to characters from either end of the string. F
 word=input("Enter a word")
 print(f"First character:{word[0]}")
 print(f"last character:{word[-1]}")
+
+
+"""
+Watch Out: Accessing an index that doesn't exist will raise an IndexError. If a string has 6 characters, valid positive indices are 0 to 5, and valid 
+negative indices are -1 to -6.
+"""

@@ -1,3 +1,5 @@
+# Bulit in functions ka jitna bhi method hai sab ke sab ASCII code par atttach hai.
+
 text="pujakumari"
 print(len(text))    #10
 print(min(text))    #a
