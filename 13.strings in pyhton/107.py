@@ -1,0 +1,12 @@
+"""
+Q107: Reverse Word Order
+Take a sentence as input. Reverse the order of words (not the 
+characters in each word). Example: 
+"Python is fun" →"fun is Python".
+"""
+def reverse_words(Sentence:str):
+    words=sentence.split()
+    words=words[::-1]
+    return " ".join(words)
+sentence="Python is fun"
+print(reverse_words(sentence))
