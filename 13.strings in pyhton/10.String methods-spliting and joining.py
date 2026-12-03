@@ -37,4 +37,4 @@ print(ans)  output:- ye error print karega kyuki list mai ek value int hai."""
 my_list2=["p","u","j","a","k","u","m","a","r","i",5,3,244.33,"python","coder"]
 ans="-".join(str(ch) for ch in my_list2)
 print(ans)      #output:-p-u-j-a-k-u-m-a-r-i-5-3-244.33-python-coder
-print(type(ans))
+print(type(ans))     #output:-<class 'str'>
