@@ -30,6 +30,6 @@ print(pythontext2.rstrip())     #output:-    Hello world
 
 #QUESTION:-
 text="###important###"
-print(text.lstrip("#"))
-print(text.rstrip("#"))
-print(text.strip("#"))
+print(text.lstrip("#"))     #output:-important###
+print(text.rstrip("#"))     #output:-###important
+print(text.strip("#"))      #output:-important

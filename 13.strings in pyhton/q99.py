@@ -12,5 +12,5 @@ def count_vowel_words(sentence:str):
             count=count+1
     return count
 
-sentence="Puja kumari is an excellent coder and  great engineer"
+sentence="Puja kumari is an excellent coder and a great engineer"
 print(count_vowel_words(sentence))

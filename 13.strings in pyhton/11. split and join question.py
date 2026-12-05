@@ -8,4 +8,18 @@ print(word_list)    #output:-['python', 'learning', 'is', 'and', 'coder', 'good'
 text2="Puja kumari is a good coder and is learning python"
 words_list2=text.split()
 words_lis2t=words_list2[::-1]
-print(" ".join(words_list2))
+print(" ".join(words_list2))            #output:-Puja kumari is a good coder and is learning python
+
+
+
+
+
+
+
+
+
+
+
+
+
+

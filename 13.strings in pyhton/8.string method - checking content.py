@@ -49,7 +49,7 @@ print(txt9.endswith("Dssds"))   #False
 age=input("Enter age")
 if age.isdigit():
     if int(age)>=18:
-        print("YOu can vote")
+        print("You can vote")
     else:
         print("you can not vote")
 else:

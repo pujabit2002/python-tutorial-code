@@ -24,8 +24,8 @@ print(text.index("a"))  #output:-3
 
 
 txt1="Puja kumari is a coder"
-print(text.replace("a", "z"))
-print(text.replace("uj", "lk"))
-print(text.replace("ar", "z"))
-print(text.replace("x","z"))
-
+print(text.replace("a", "z"))     #Pujz kumzri is z coder
+print(text.replace("uj", "lk"))   #Plka kumari is a coder
+print(text.replace("ar", "z"))    #Puja kumzi is a coder
+print(text.replace("x","z"))      #Puja kumari is a coder  # agar replace method ke under jo string exits nhi karta hai usko phir bhi error nhi deta hai.and
+  
