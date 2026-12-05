@@ -15,5 +15,6 @@ print(id(xyz))
 print(id(abc))
 
 #agar address change hai tho hmm kisi mai bhi change karege sab mai change hoga.\
-print(original is copy)
-print(original==copy)
+print(original is copy) #is hai jo address check karta hai
+print(original== copy) #==hai jo value check karta hai
+

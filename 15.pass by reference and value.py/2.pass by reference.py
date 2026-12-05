@@ -21,3 +21,4 @@ def add_item(x):
 nums=[1,2,3]
 add_item(nums)
 print(f"outside function = {nums}")
+#agar sirf inside function mai change karna hai tho deep cop use krkke sakte hai.
