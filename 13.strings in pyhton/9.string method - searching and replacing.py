@@ -27,5 +27,5 @@ txt1="Puja kumari is a coder"
 print(text.replace("a", "z"))     #Pujz kumzri is z coder
 print(text.replace("uj", "lk"))   #Plka kumari is a coder
 print(text.replace("ar", "z"))    #Puja kumzi is a coder
-print(text.replace("x","z"))      #Puja kumari is a coder  # agar replace method ke under jo string exits nhi karta hai usko phir bhi error nhi deta hai.and
+print(text.replace("x","z"))      #Puja kumari is a coder  # agar replace method ke under jo string exits nhi karta hai usko phir bhi error nhi deta hai.and jo hmm variable mai value dete ahi wahi print kr deta hai.and
   

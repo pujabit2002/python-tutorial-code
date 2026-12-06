@@ -1,4 +1,5 @@
 class Student:
+    #Attributes
     roll_no=0
     name=""
     gender=""
@@ -22,8 +23,8 @@ student2.roll_no=2
 student2.name="kumu"
 student2.age=29
 student2.gender="Male"
-print(student2)
-print(student2.roll_no)
-print(student2.name)
-print(student2.age)
-print(student2.gender)
+print(student2)                 #output:-<__main__.Student object at 0x000001E89B4165D0>
+print(student2.roll_no)         #output:-2
+print(student2.name)            #output:-kumu
+print(student2.age)             #output:-29
+print(student2.gender)          #output:-Male

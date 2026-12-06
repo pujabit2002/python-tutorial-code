@@ -5,6 +5,7 @@ class Student:
     gender=""
     age=0
     #NOTE:-self:->class ke under jab hmm function banate hai tho bracket ke under self aate hai
+    # ye method hai .... function nhi hai
     def display_details(self):            #self->self ka matlab jo objects call kr raha hai na wo iss self ke under aa jata hai
         print(f"Roll no = {self.roll_no}")
         print(f"Name = {self.name}")

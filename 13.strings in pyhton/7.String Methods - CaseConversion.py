@@ -15,12 +15,10 @@ agar aise hmm likhte hai tho wo upper case or method kaam nhi karega kyuki strin
 tho sabse pehle usko ek variable mai assign kr lege aur uske baad print karege
 """
 ans=text.upper()
-print(ans)    #PUJA KUMARI IS A CODER
-print(text)    #Puja kumari is a coder
-print(text.upper())    #PUJA KUMARI IS A CODER
+print(ans)     #PUJA KUMARI IS A CODERA#@!$^* JH8345342.,;[]'A#3#
+print(text)      #Puja kumari is a codera#@!$^* JH8345342.,;[]'a#3#
+print(text.upper())      #PUJA KUMARI IS A CODERA#@!$^* JH8345342.,;[]'A#3#
 print(text.lower())     #puja kumari is a codera#@!$^* jh8345342.,;[]'a#3#
 print(text.title())    #Puja Kumari Is A Codera#@!$^* Jh8345342.,;[]'A#3#
 print(text.capitalize())    #Puja Kumari Is A Codera#@!$^* Jh8345342.,;[]'A#3#
-print(text.swapcase())    #13. in pyhton/7.String Methods - CaseConversion.py
-
-
+print(text.swapcase())    #pUJA KUMARI IS A CODERA#@!$^* jh8345342.,;[]'A#3#
