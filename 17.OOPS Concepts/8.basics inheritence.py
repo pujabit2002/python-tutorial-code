@@ -7,9 +7,11 @@ class Animal:
     def sleep(self):
         print(f"{self.name} is sleeping")
 class Dog(Animal):
-    pass
+    def bark(self):
+        print(f"{self.name} is barking")
 d1=Dog("Abc", 6)
-d1.sleep()
-d1.speak()
-print(d1.age)
-print(d1.name)
+d1.sleep()         #Abc is sleeping
+d1.speak()         #Abc is speaking
+d1.bark()
+print(d1.age)      #6
+print(d1.name)     #Abc
