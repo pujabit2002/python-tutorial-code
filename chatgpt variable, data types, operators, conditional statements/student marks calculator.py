@@ -15,7 +15,7 @@ sub3=int(input("Enter the marks3"))
 sub4=int(input("Enter the marks4"))
 sub5=int(input("Enter the marks5"))
 total=sub1+sub2+sub3+sub4+sub5
-percentage=total/5
+percentage=(total/500)*100
 average=total/5
 print(f"Total marks: {total}")
 print(f"Percentage: {percentage:.1f}%")
