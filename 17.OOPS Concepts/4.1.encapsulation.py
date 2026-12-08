@@ -18,6 +18,8 @@ b1.deposit(500)
 print(b1.get_balance())
 b1.deposit(-10000)
 print(b1.get_balance())
-print(b1.__Bank__balance)
 
+
+#Advance level
+#print(b1.__Bank__balance)
 #jab bhi koi hmm __balance banate hai na tho actually kya karta hai wo __Bank__balance internally kar deta hai.
