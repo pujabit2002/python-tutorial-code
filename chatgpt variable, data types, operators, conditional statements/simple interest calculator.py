@@ -13,5 +13,6 @@ rate=int(input("Enter the rate of interest"))
 time=int(input("Enter the time"))
 simple_interest=principal*rate*time/100
 total_amount=principal*(1+rate*time/100)
+#total_amount=principal+simple_interest     #hmm aise bhi total amount calculate kr sakte hai
 print(f"simple interest: {simple_interest:.1f}")
 print(f"Total Amount: {total_amount}")

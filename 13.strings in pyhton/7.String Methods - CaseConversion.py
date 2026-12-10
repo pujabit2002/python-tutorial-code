@@ -20,5 +20,6 @@ print(text)      #Puja kumari is a codera#@!$^* JH8345342.,;[]'a#3#
 print(text.upper())      #PUJA KUMARI IS A CODERA#@!$^* JH8345342.,;[]'A#3#
 print(text.lower())     #puja kumari is a codera#@!$^* jh8345342.,;[]'a#3#
 print(text.title())    #Puja Kumari Is A Codera#@!$^* Jh8345342.,;[]'A#3#
+#capitalize hai jo san sentence ka first letter capital karta hai.
 print(text.capitalize())    #Puja Kumari Is A Codera#@!$^* Jh8345342.,;[]'A#3#
 print(text.swapcase())    #pUJA KUMARI IS A CODERA#@!$^* jh8345342.,;[]'A#3#
