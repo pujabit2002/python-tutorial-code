@@ -12,6 +12,6 @@ class Dog(Animal):
 d1=Dog("Abc", 6)
 d1.sleep()         #Abc is sleeping
 d1.speak()         #Abc is speaking
-d1.bark()
+d1.bark()          #Abc is barking
 print(d1.age)      #6
 print(d1.name)     #Abc
