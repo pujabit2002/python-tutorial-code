@@ -10,3 +10,7 @@ class Cow:
 animals=[Dog(), Cat(), Cow()]
 for animal in animals:
     animal.speak()
+"""output:-
+Woof!
+Meow!
+Moo!"""

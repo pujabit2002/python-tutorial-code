@@ -10,4 +10,4 @@ class C:
 class D(B,C):
     pass
 d=D()
-d.hello()
+d.hello()             #Hello from B.....kyuki jab hmm class D banaye tho usme hmm do diye B,C kkrke tho wo sabse pehle priority Pehle(B) bala ko dega.

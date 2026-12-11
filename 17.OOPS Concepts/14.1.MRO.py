@@ -12,4 +12,4 @@ class D(B,C):
     pass
 d=D()
 d.hello()      #output:-B
-print(D.__mro__)
+print(D.__mro__)       #output:-(<class '__main__.D'>, <class '__main__.B'>, <class '__main__.C'>, <class '__main__.A'>, <class 'object'>) 
