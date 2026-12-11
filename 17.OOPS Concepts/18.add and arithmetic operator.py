@@ -1,8 +1,8 @@
 class Distance:
-    def __init__(Self,km):
+    def __init__(self,km):
         self.km=km
-    def __add__(self,other):
-        return self.km+other.km
 d1=Distance(10)
 d2=Distance(5)
-print(d1.km)
+#hmm koi 2 object ko direct add nhi kr sakte hai... aise hmm nhi likh sakte hai print(d1+d2)
+# hmm aise likhge print(d1.km+d2.km)
+print(d1.km+d2.km)
