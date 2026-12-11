@@ -12,3 +12,4 @@ print(a==b)
 print(a==c)
 print(a<c)
 print(a>c)
+#hmm 2 object ko compare kr rahe hai
