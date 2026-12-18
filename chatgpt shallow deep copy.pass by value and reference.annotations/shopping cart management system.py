@@ -59,7 +59,7 @@ print(shallow_cart)
 deep_cart=copy.deepcopy(shallow_cart)
 deep_cart["P103"]["Price"] = 3500
 deep_cart["P103"]["Features"].append("Wireless")
-deep_cart["P101"]["quantity"] = 2
+deep_cart["P101"]["Quantity"] = 2
 
 print("\nOriginal Cart After Deep Copy Modifications:")
 print(shopping_cart)
