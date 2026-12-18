@@ -41,7 +41,7 @@ Your turn: Send me your Python code. I'll evaluate it line by line, just like ou
 import copy
 shopping_cart={
     "P101":{"Product":"Laptop", "Price":50000, "Quantity":1, "Features":["16GB RAM", "SSD"]},
-    "P102":{"Product":"Mobile", "Price":25000, "Quantity":2, "Featuers":["5G", "AMOLED"]},
+    "P102":{"Product":"Mobile", "Price":25000, "Quantity":2, "Features":["5G", "AMOLED"]},
     "P103":{"Product":"Headphones", "Price":3000, "Quantity":1, "Features":["Bluetooth", "Noise Cancellation"]}
 }
 print("Original Shopping Cart:.")
@@ -57,7 +57,7 @@ print("\nShallow Copied Cart:")
 print(shallow_cart)
 
 deep_cart=copy.deepcopy(shallow_cart)
-deep_cart["P103"]["price"] = 3500
+deep_cart["P103"]["Price"] = 3500
 deep_cart["P103"]["Features"].append("Wireless")
 deep_cart["P101"]["quantity"] = 2
 
