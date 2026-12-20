@@ -1,3 +1,5 @@
+#List Method (append, insert, pop, clear,  remove) modify the original list.
+
 lst=["Anirudh", 54,21.98, True, "Surat"]
 print(lst)
 lst.append(100)

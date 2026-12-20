@@ -1,3 +1,4 @@
+#Built In Function (len, sum, max, min, sorted) does not modify the original list.
 marks=[23, 45,76, 46, 78,84, 28]
 # To get the length
 n=len(marks)
