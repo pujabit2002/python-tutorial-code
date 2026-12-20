@@ -31,6 +31,7 @@ Tasks
 18. Check whether "Laptop" exists using the membership operator.
 19. Use list comprehension to create a new list containing products whose names have more than 5 characters.
 """
+
 products=["Laptop", "Mobile", "Headphones", "Keyboard", "Mouse", "Monitor"] 
 #Total number pf products
 print(f"Total number of products: {len(products)}")
