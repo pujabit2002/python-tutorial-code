@@ -112,3 +112,4 @@ Error message = invalid literal for int() with base 10: 'kupu'
 #Example
 l=[1,2,3]
 print(type(l).__name__)
+#output:  list
