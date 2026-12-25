@@ -22,11 +22,11 @@ class Person:
         print(f"Name: {self.name}")
         print(f"Age: {self.age}")
 class Student(Person):
-    def __init__(self, name, age, course):
+    def __init__(self, name,age, course):
         super().__init__(name,age)
         self.course=course
     def display_student(self):
         self.display_person()
-        print(f"COurse: {self.course}")
-student=Student("Puja", 24,"M>Tech AI")
+        print(f"COurse:{self.course}")
+student=Student("KUMU",39,"AI:DSE")
 student.display_student()
