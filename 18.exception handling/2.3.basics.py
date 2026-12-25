@@ -29,3 +29,18 @@ try:
     print(reult)
 except (ValueError, ZeroDivisionError):
     print("Invalid input. Try again")
+
+"""
+output:
+iska 1st output:
+Enter number = 10
+10.0
+
+iska 2nd output:
+Enter number = 0
+Invalid input. Try again
+
+iska 3rd output:
+Enter number = kupu
+Invalid input. Try again
+"""

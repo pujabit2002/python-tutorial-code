@@ -48,4 +48,6 @@ for i in employee_salary:
 for y in employee_salary:
     percentage=y/100
     increase=y+percentage
-    print(f"Increase employee salary by 10% = {increase}")    
+    print(f"Increase employee salary by 10% = {increase}")  
+
+  

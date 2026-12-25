@@ -51,6 +51,15 @@ Traceback (most recent call last):
 KeyError: 'age'
 """
 
+
+
+"""
 text="hello"
 print(text.append("!"))
-
+output:-
+Traceback (most recent call last):
+  File "d:\MTech2027-29\python-tutorial-code\18.exception handling\2.2.basics.py", line 55, in <module>
+    print(text.append("!"))
+          ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'append' 
+"""

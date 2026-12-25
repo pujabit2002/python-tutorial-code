@@ -1,3 +1,6 @@
+#Inheritence: Reusing Code Through Parent -Child Relationship
+#Inhertence: Inheritence lets a new class (the child) automatically reuse the attributes and methods of an existing class (the parent).abs
+#Real world analogy:- A Car IS A Vehicle - every car shares vehicle propertied (wheels,engline,fuel)
 class Vehicle:
     def __init__(self,brand):
         self.brand=brand

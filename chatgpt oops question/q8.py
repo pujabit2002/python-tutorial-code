@@ -18,15 +18,17 @@ Requirements:
 class Student:
     school_name="ABC School"
     total_students=0
-    def __init__(self, name=str, roll_number=int, marks=int):
+    def __init__(self, name:str, roll_number:int, marks:int):
         self.name=name
         self.roll_number=roll_number
         self.marks=marks
         Student.total_students=Student.total_students+1
     def display_details(self):
+        print(f"School Name: {Student.school_name}")
         print(f"Student Name: {self.name}")
         print(f"Roll Number: {self.roll_number}")
         print(f"Marks:{self.marks}")
+        print()
     @classmethod
     def display_total_students(cls):
         print(f"Total Students: {cls.total_students}")

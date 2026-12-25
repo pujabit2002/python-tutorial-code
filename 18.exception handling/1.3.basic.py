@@ -8,3 +8,10 @@ except:
     print("some eror occured")
 print("Hello")
 print("Done")
+"""
+output:
+Enter age: kupu
+some eror occured
+Hello
+Done
+"""

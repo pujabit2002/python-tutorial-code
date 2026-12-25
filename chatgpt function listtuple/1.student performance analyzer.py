@@ -47,7 +47,6 @@ def collected_10marks_student(marks):
 
     new_list1=sorted(marks)
     print(new_list1)
-marks_of_10=collected_10marks_student([78, 85, 92, 45, 67, 89, 34, 95, 56, 73])
-print(f"Marks of 10th student :{marks_of_10}")
+collected_10marks_student([78, 85, 92, 45, 67, 89, 34, 95, 56, 73])
 collected_10marks_student([23,75,83,58,96,42,85,45])
 collected_10marks_student([85,79,59,6986,39,49])

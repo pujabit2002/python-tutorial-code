@@ -25,6 +25,9 @@ products=[
     ["Keyboard", 1200, 1],
     ["Headphones", 2000, 2]
 ]
-n=len(products[0])
+rows=len(products)
+columns=len(products[0])
 print(products)
-print(n)
+for i in range(0,rows):
+    for j in range(0,columns):
+        

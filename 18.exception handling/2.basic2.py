@@ -84,6 +84,7 @@ ValueError: invalid literal for int() with base 10: 'dfre'
 """
 
 # hmm ZeroDivisionError ko handle kr raha hu but ValueError ko handle nhi kr raha hai tho iske liye niche code hai
+#5th methhod
 try:
     num1=int(input("Enter number 1 = "))
     num2=int(input("Enter number 2 = "))
@@ -99,5 +100,20 @@ Enter number 2 = abc
 Please enter proper integers
 
 iska 2nd output: 
-
+Enter number 1 = 50
+Enter number 2 = 0
+cannt divide by zero, please enter proper integers
 """
+
+#6th method
+try:
+    num1=int(input("Enter number 1 = "))
+    num2=int(input("Enter number 2 = "))
+    print(f"num1/num2 = {num1/num2}")
+except ZeroDivisionError:
+    print("cannt divide by zero, please enter proper integers")
+except ValueError:
+    print("please enter proper integers")
+except:
+    print("some error occured")          #yaha par hmm some error occured isliye print kara rahe hai ki agar ZeroDivisionError aur ValueError nhi hai tho somme error occurred print karega
+    

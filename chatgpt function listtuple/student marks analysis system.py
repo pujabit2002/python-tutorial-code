@@ -1,3 +1,26 @@
+"""
+Student Marks Analysis System
+Imagine you are developing a student result management system for a school.
+
+A teacher has recorded the marks of 10 students in a Mathematics examination.
+marks = [78, 85, 92, 45, 67, 89, 34, 95, 56, 73]
+
+
+The school wants to analyze the students' performance.
+
+Your task is to write a Python program that performs the following operations:
+1. Calculate the total marks obtained by all 10 students.
+2. Calculate the average marks.
+3. Find the highest marks.
+4. Find the lowest marks.
+5. Count how many students passed (passing marks = 40).
+6. Count how many students failed.
+7. Create a new list containing only students who scored 80 or above.
+8. Sort all students' marks in descending order.
+9. Find the second-highest marks.
+10. Calculate the percentage of students who passed.
+"""
+
 marks=[78, 85, 92, 45, 67, 89, 34, 95, 56, 73]
 
 #Calculate the total marks obtained by all 10 students.
